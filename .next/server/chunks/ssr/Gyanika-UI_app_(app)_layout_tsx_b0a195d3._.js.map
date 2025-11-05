@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/proxpc/Gyanika-UI/app/%28app%29/layout.tsx"],"sourcesContent":["import { headers } from 'next/headers';\nimport { getAppConfig } from '@/lib/utils';\n\ninterface LayoutProps {\n  children: React.ReactNode;\n}\n\nexport default async function Layout({ children }: LayoutProps) {\n  return (\n    <>\n      {children}\n    </>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAOe,eAAe,OAAO,EAAE,QAAQ,EAAe;IAC5D,qBACE;kBACG;;AAGP","debugId":null}}]
+}

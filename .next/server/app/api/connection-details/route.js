@@ -1,0 +1,11 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/connection-details/route.js")
+R.c("server/chunks/[root-of-the-server]__d0c56992._.js")
+R.c("server/chunks/baf27_next_34f4b0f5._.js")
+R.c("server/chunks/b8adb_@bufbuild_protobuf_dist_esm_d3f9023b._.js")
+R.c("server/chunks/19e05_@livekit_protocol_dist_index_mjs_8e2caa3b._.js")
+R.c("server/chunks/c57a6_jose_dist_node_esm_ceee4494._.js")
+R.c("server/chunks/a84d7_livekit-server-sdk_dist_1f2ba844._.js")
+R.c("server/chunks/[root-of-the-server]__d232dd51._.js")
+R.m("[project]/Gyanika-UI/.next-internal/server/app/api/connection-details/route/actions.js [app-rsc] (server actions loader, ecmascript)")
+R.m("[project]/Gyanika-UI/node_modules/.pnpm/next@15.5.2_react-dom@19.1.1_react@19.1.1__react@19.1.1/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/Gyanika-UI/app/api/connection-details/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/Gyanika-UI/node_modules/.pnpm/next@15.5.2_react-dom@19.1.1_react@19.1.1__react@19.1.1/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/Gyanika-UI/app/api/connection-details/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

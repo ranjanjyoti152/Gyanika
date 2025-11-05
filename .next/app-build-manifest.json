@@ -1,0 +1,47 @@
+{
+  "pages": {
+    "/(app)/page": [
+      "static/chunks/baf27_next_dist_9f1868eb._.js",
+      "static/chunks/Gyanika-UI_app_favicon_ico_mjs_cdab582e._.js",
+      "static/chunks/[root-of-the-server]__2ba839a1._.css",
+      "static/chunks/487ad__pnpm_1edbd35b._.js",
+      "static/chunks/Gyanika-UI_2ee8862e._.js",
+      "static/chunks/Gyanika-UI_app_layout_tsx_71c2deb2._.js",
+      "static/chunks/baf27_next_dist_client_components_builtin_global-error_9f7979c8.js",
+      "static/chunks/Gyanika-UI_8f07f9ac._.js",
+      "static/chunks/450e8_livekit-client_dist_livekit-client_esm_mjs_1361b906._.js",
+      "static/chunks/d3c48_@livekit_components-react_dist_6026c0d5._.js",
+      "static/chunks/ca1b8_@phosphor-icons_react_dist_5b804f75._.js",
+      "static/chunks/3348c_motion_dist_es_7bb117df._.js",
+      "static/chunks/0ab3b_@radix-ui_react-select_dist_index_mjs_33705d92._.js",
+      "static/chunks/487ad__pnpm_1bb53131._.js",
+      "static/chunks/Gyanika-UI_app_(app)_page_tsx_9f7979c8._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_a27bbc12._.js",
+      "static/chunks/baf27_next_dist_compiled_react-dom_0474468e._.js",
+      "static/chunks/baf27_next_dist_compiled_next-devtools_index_750cc898.js",
+      "static/chunks/baf27_next_dist_compiled_c5f05663._.js",
+      "static/chunks/baf27_next_dist_client_1e30768a._.js",
+      "static/chunks/baf27_next_dist_28deb057._.js",
+      "static/chunks/5151e_@swc_helpers_cjs_918a26bd._.js",
+      "static/chunks/Gyanika-UI_a0ff3932._.js",
+      "static/chunks/turbopack-Gyanika-UI_9bf75ae4._.js"
+    ],
+    "/_not-found/page": [
+      "static/chunks/baf27_next_dist_9f1868eb._.js",
+      "static/chunks/Gyanika-UI_app_favicon_ico_mjs_cdab582e._.js",
+      "static/chunks/[root-of-the-server]__2ba839a1._.css",
+      "static/chunks/487ad__pnpm_1edbd35b._.js",
+      "static/chunks/Gyanika-UI_2ee8862e._.js",
+      "static/chunks/Gyanika-UI_app_layout_tsx_71c2deb2._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_a27bbc12._.js",
+      "static/chunks/baf27_next_dist_compiled_react-dom_0474468e._.js",
+      "static/chunks/baf27_next_dist_compiled_next-devtools_index_750cc898.js",
+      "static/chunks/baf27_next_dist_compiled_c5f05663._.js",
+      "static/chunks/baf27_next_dist_client_1e30768a._.js",
+      "static/chunks/baf27_next_dist_28deb057._.js",
+      "static/chunks/5151e_@swc_helpers_cjs_918a26bd._.js",
+      "static/chunks/Gyanika-UI_a0ff3932._.js",
+      "static/chunks/turbopack-Gyanika-UI_9bf75ae4._.js"
+    ]
+  }
+}
